@@ -430,7 +430,7 @@ jobs:
         run: |
           py=python3; [ "$RUNNER_OS" = Windows ] && py=python
           "$py" -I "$PROMETHEUS_CI/recording.py" start replay --jar cm-replay.jar --ready 47801 \
-            -- replay/recording.jsonl --unanswered replay/unanswered.txt
+            -- replay/published.jsonl --unanswered replay/unanswered.txt
       - name: Run Verity
         id: verity
         uses: prometheusreengineering/verity@v2
