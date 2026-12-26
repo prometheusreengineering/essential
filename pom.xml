@@ -86,7 +86,7 @@
         <dependency>
             <groupId>ing.prometheusreengineer.verity</groupId>
             <artifactId>verity-api</artifactId>
-            <version>1.0.2</version>
+            <version>2.1.0</version>
         </dependency>
         <!-- Only so javac 22+ can read Essential's signatures: it fails on a type annotation whose type (here Kotlin's
              Function0) is missing. Not used by our code, not shipped, and kept off the test classpath, where Essential's
