@@ -34,6 +34,7 @@ That's every version Essential ships.
 - **Every cosmetic's data saved** to `essential/dumps/`, one file per cosmetic, if you want to look inside.
 - **Safe across Essential updates**: if an update changes something Prometheus hooks into, that part is skipped
   instead of crashing your game.
+- **Checked on every Essential version**: every version and loader Essential ships is started in game every day.
 
 > [!NOTE]
 > Everything is unlocked in your game only. Essential's servers still save only the cosmetics you own, so other players

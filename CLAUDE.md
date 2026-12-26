@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Prometheus patch for Essential Mod: a set of Mixins that unlock every Essential cosmetic client-side, dump cosmetic data, and keep legacy (removed/expired) cosmetics working. Read [CONTRIBUTING.md](CONTRIBUTING.md) for entrypoint design, commit style (Conventional Commits) and the project's AI policy.
+Prometheus patch for Essential: a set of Mixins that unlock every Essential cosmetic client-side, dump cosmetic data, and keep legacy (removed/expired) cosmetics working. Read [CONTRIBUTING.md](CONTRIBUTING.md) for entrypoint design, commit style (Conventional Commits) and the project's AI policy.
 
 ## Layout
 
