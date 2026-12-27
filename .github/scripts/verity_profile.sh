@@ -45,9 +45,7 @@ jq --arg v "$essential" \
         "-Dprometheus.folder=" + $folder,
         "-Dprometheus.offline=true",
         "-Dprometheus.core.path=" + $core,
-        "-Dprometheus.patch.essential.path=" + $patch,
-        # its name in patches.json before the repository was renamed
-        "-Dprometheus.patch.minecraft-essential.path=" + $patch
+        "-Dprometheus.patch.essential.path=" + $patch
       ] + (if $agent == "" then [] else [$agent] end)
     | .files = [{from: $prepared, to: $folder}] + (.files // [])' verity.json > profile.json
 mv profile.json verity.json
