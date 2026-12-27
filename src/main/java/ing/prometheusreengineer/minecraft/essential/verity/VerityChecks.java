@@ -44,7 +44,7 @@ import java.util.Set;
  */
 public final class VerityChecks {
     static final String MIXIN_CONFIG = "prometheus.essential.mixins.json";
-    /** Set by verity.json: the ws:// address of cm-replay (from minecraft-essential-data's snapshot branch). */
+    /** Set by verity.json: the ws:// address of cm-replay (from essential-data's snapshot branch). */
     static final String REPLAY_PROPERTY = "prometheus.verity.cm";
     private static final String MIXIN_MERGED = "org.spongepowered.asm.mixin.transformer.meta.MixinMerged";
     private static final String MIXIN_DESC = "Lorg/spongepowered/asm/mixin/Mixin;";

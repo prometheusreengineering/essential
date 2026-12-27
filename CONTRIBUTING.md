@@ -4,7 +4,7 @@ Want help contributing? Join the [Discord](https://discord.gg/BFDWmPfmXg)!
 
 ## Code Contributions
 
-The patch has no loader entry points or mod metadata: the [Prometheus loader](https://github.com/prometheusreengineering/prometheus-minecraft) adds the jar to the game's class path, registers `prometheus.essential.mixins.json` and calls [`PrometheusEssential`](src/main/java/ing/prometheusreengineer/minecraft/essential/PrometheusEssential.java) (declared in `META-INF/services`). That runs before Essential's classes load, so it must never touch them. The real work starts when `Essential#init` hooks the connection manager up to the game ([`MixinConnectionManager`](src/main/java/ing/prometheusreengineer/minecraft/essential/mixin/gg/essential/network/connectionmanager/MixinConnectionManager.java)), the same on every loader.
+The patch has no loader entry points or mod metadata: the [Prometheus loader](https://github.com/prometheusreengineering/prometheus) adds the jar to the game's class path, registers `prometheus.essential.mixins.json` and calls [`PrometheusEssential`](src/main/java/ing/prometheusreengineer/minecraft/essential/PrometheusEssential.java) (declared in `META-INF/services`). That runs before Essential's classes load, so it must never touch them. The real work starts when `Essential#init` hooks the connection manager up to the game ([`MixinConnectionManager`](src/main/java/ing/prometheusreengineer/minecraft/essential/mixin/gg/essential/network/connectionmanager/MixinConnectionManager.java)), the same on every loader.
 
 Please use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) in your pull request titles.
 
@@ -31,11 +31,11 @@ on the pull request show the results, and the Coverage check marks the lines you
 ### Running it in game
 
 1. Install Essential and the
-   [Prometheus loader](https://github.com/prometheusreengineering/prometheus-minecraft/releases/latest) in an instance's
+   [Prometheus loader](https://github.com/prometheusreengineering/prometheus/releases/latest) in an instance's
    `mods` folder (Prism, the official launcher, ...).
 2. Add this JVM argument to the instance, so the loader takes your build instead of downloading the released patch:
    ```
-   -Dprometheus.patch.minecraft-essential.path=<this repo>/target/prometheus-<version>-essential.jar
+   -Dprometheus.patch.essential.path=<this repo>/target/prometheus-<version>-essential.jar
    ```
    Add `-Dprometheus.debug=true` for debug lines too.
 3. Start the game. The patch logs to `logs/essential.log` in the Prometheus folder (`%APPDATA%\.minecraft\prometheus` on
@@ -76,8 +76,8 @@ The use of AI-generated code is allowed so long as
 ## Cosmetic Contributions
 
 Prometheus can only bring back a legacy cosmetic if its ID is in
-[cosmetics.json](https://github.com/prometheusreengineering/minecraft-essential-data/blob/main/cosmetics.json), in
-minecraft-essential-data. Every cosmetic Essential's store shows is added automatically, several times a day, so what
+[cosmetics.json](https://github.com/prometheusreengineering/essential-data/blob/main/cosmetics.json), in
+essential-data. Every cosmetic Essential's store shows is added automatically, several times a day, so what
 we need are IDs of cosmetics that left the store before they got there. Each build bundles that list as a fallback,
 so this repo has no copy to edit.
 
@@ -99,15 +99,15 @@ Places to look:
 To list the IDs you have that the shared list doesn't, run this in that folder:
 
 ```bash
-python3 -c "import json, urllib.request as u; shared = set(json.load(u.urlopen('https://raw.githubusercontent.com/prometheusreengineering/minecraft-essential-data/main/cosmetics.json'))); print('\n'.join(sorted(set(json.load(open('cosmetics.json'))) - shared)))"
+python3 -c "import json, urllib.request as u; shared = set(json.load(u.urlopen('https://raw.githubusercontent.com/prometheusreengineering/essential-data/main/cosmetics.json'))); print('\n'.join(sorted(set(json.load(open('cosmetics.json'))) - shared)))"
 ```
 
 ### Sharing them
 
 - Open a pull request adding them to
-  [cosmetics.json](https://github.com/prometheusreengineering/minecraft-essential-data/blob/main/cosmetics.json), with a
+  [cosmetics.json](https://github.com/prometheusreengineering/essential-data/blob/main/cosmetics.json), with a
   title starting with `cosmetics:`; or
-- [open an issue](https://github.com/prometheusreengineering/minecraft-essential-data/issues/new?template=cosmetic_ids.yml)
+- [open an issue](https://github.com/prometheusreengineering/essential-data/issues/new?template=cosmetic_ids.yml)
   there with the IDs.
 
 Once an ID is on the list, every player gets it at their next startup, without an update. Essential has to still have

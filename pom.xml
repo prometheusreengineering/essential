@@ -80,7 +80,7 @@
             <groupId>ing.prometheusreengineer.minecraft</groupId>
             <artifactId>minecraft-lib</artifactId>
             <!-- compile time only: the API patches use; the game runs the core's copy -->
-            <version>1.1.0</version>
+            <version>1.1.2</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
@@ -157,7 +157,7 @@
                 <artifactId>maven-antrun-plugin</artifactId>
                 <version>3.1.0</version>
                 <executions>
-                    <!-- The jar bundles minecraft-essential-data's current cosmetics.json as the offline fallback. The
+                    <!-- The jar bundles essential-data's current cosmetics.json as the offline fallback. The
                          last good download is kept under the local repository, so builds work offline once it's
                          there; a truncated download (no closing bracket) is ignored, and theShippedListIsValid checks
                          the rest. -->
@@ -292,6 +292,6 @@
         <maven.compiler.release>8</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <!-- Also EssentialCosmeticsFileData.DOWNLOAD_URL, which installed patches merge in at startup. -->
-        <cosmetics.url>https://raw.githubusercontent.com/prometheusreengineering/minecraft-essential-data/refs/heads/main/cosmetics.json</cosmetics.url>
+        <cosmetics.url>https://raw.githubusercontent.com/prometheusreengineering/essential-data/refs/heads/main/cosmetics.json</cosmetics.url>
     </properties>
 </project>

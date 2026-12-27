@@ -1,5 +1,5 @@
 <!-- Title: Conventional Commits, e.g. `fix: keep legacy capes in outfits`. Cosmetic IDs go to
-minecraft-essential-data instead. -->
+essential-data instead. -->
 
 ## What and why
 
@@ -19,5 +19,5 @@ version. CI runs every version and loader through Verity. -->
       `lambda$...`), and their targets exist in current Essential builds.
 - [ ] New mixin handlers catch `RuntimeException | LinkageError` and pass it to `Problems.report`, so an Essential
       change can't crash the game.
-- [ ] I followed the [AI policy](https://github.com/prometheusreengineering/minecraft-essential/blob/main/CONTRIBUTING.md#ai): I wrote or understand every line, and I'm the one discussing
+- [ ] I followed the [AI policy](https://github.com/prometheusreengineering/essential/blob/main/CONTRIBUTING.md#ai): I wrote or understand every line, and I'm the one discussing
       this PR.
