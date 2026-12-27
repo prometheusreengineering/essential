@@ -35,9 +35,9 @@ public class EssentialCosmeticsFileData {
     private static final @NotNull Log log = Log.get("essential", "cosmetics");
     private static final Gson GSON = new Gson();
     private static final @NotNull Type SET_TYPE = new TypeToken<LinkedHashSet<String>>() {}.getType();
-    // Kept up to date, several times a day, with every id seen in Essential's store (minecraft-essential-data's record workflow).
+    // Kept up to date, several times a day, with every id seen in Essential's store (essential-data's record workflow).
     static final @NotNull URI DOWNLOAD_URL = URI.create(
-            "https://raw.githubusercontent.com/prometheusreengineering/minecraft-essential-data/refs/heads/main/cosmetics.json");
+            "https://raw.githubusercontent.com/prometheusreengineering/essential-data/refs/heads/main/cosmetics.json");
 
     private final @NotNull Path file;
     private final @NotNull Callable<@Nullable InputStream> bundled;

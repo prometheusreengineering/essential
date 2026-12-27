@@ -4,7 +4,7 @@
 # patches.json, from the build job) already downloaded.
 #
 # The game only gets stage 0 (verity.json's mods); the core and the patch come from the paths below, as
-# -Dprometheus.core.path and -Dprometheus.patch.minecraft-essential.path, and the core reads patches.json from the
+# -Dprometheus.core.path and -Dprometheus.patch.essential.path, and the core reads patches.json from the
 # prometheus folder's cache, offline, so a run never asks GitHub for anything.
 #
 # Each game gets its own prometheus folder: ./prometheus is copied to .prometheus in its game directory (the profile's
@@ -45,6 +45,8 @@ jq --arg v "$essential" \
         "-Dprometheus.folder=" + $folder,
         "-Dprometheus.offline=true",
         "-Dprometheus.core.path=" + $core,
+        "-Dprometheus.patch.essential.path=" + $patch,
+        # its name in patches.json before the repository was renamed
         "-Dprometheus.patch.minecraft-essential.path=" + $patch
       ] + (if $agent == "" then [] else [$agent] end)
     | .files = [{from: $prepared, to: $folder}] + (.files // [])' verity.json > profile.json
