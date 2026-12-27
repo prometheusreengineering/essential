@@ -3,11 +3,11 @@
 A [Prometheus](https://github.com/prometheusreengineering/prometheus-minecraft) patch for Essential that unlocks every
 cosmetic and emote in your game, including legacy ones Essential no longer sells.
 
-[![Download Count](https://img.shields.io/github/downloads/prometheusreengineering/minecraft-essential/total?style=for-the-badge)](https://github.com/prometheusreengineering/minecraft-essential/releases/)
-[![Discord](https://img.shields.io/discord/1197794960985043034?style=for-the-badge&label=Discord&color=rgb(88%2C%20101%2C%20242)%20)](https://discord.gg/BFDWmPfmXg)
-[![Unit tests](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fprometheusreengineering%2Fminecraft-essential%2Fbadges%2Funit-tests.json&style=for-the-badge)](https://github.com/prometheusreengineering/minecraft-essential/actions/workflows/verity.yml)
-[![Verity](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fprometheusreengineering%2Fminecraft-essential%2Fbadges%2Fgames.json&style=for-the-badge)](https://github.com/prometheusreengineering/minecraft-essential/actions/workflows/verity.yml)
-[![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fprometheusreengineering%2Fminecraft-essential%2Fbadges%2Fcoverage.json&style=for-the-badge)](https://github.com/prometheusreengineering/minecraft-essential/actions/workflows/verity.yml)
+[![Download Count](https://raw.githubusercontent.com/prometheusreengineering/.github/badges/minecraft-essential/downloads.svg)](https://github.com/prometheusreengineering/minecraft-essential/releases/)
+[![Discord](https://raw.githubusercontent.com/prometheusreengineering/.github/badges/discord.svg)](https://discord.gg/BFDWmPfmXg)
+[![Unit tests](https://raw.githubusercontent.com/prometheusreengineering/minecraft-essential/badges/unit-tests.svg)](https://github.com/prometheusreengineering/minecraft-essential/actions/workflows/verity.yml)
+[![Verity](https://raw.githubusercontent.com/prometheusreengineering/minecraft-essential/badges/games.svg)](https://github.com/prometheusreengineering/minecraft-essential/actions/workflows/verity.yml)
+[![Coverage](https://raw.githubusercontent.com/prometheusreengineering/minecraft-essential/badges/coverage.svg)](https://github.com/prometheusreengineering/minecraft-essential/actions/workflows/verity.yml)
 
 ## Compatibility
 
